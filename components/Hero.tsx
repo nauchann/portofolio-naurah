@@ -41,7 +41,7 @@ const Hero = () => {
                 >
                     <div className="flex items-center gap-2 mb-4">
                         <span className="px-3 py-1 text-xs font-mono font-bold text-orange-500 border border-orange-500/30 bg-orange-500/10 tracking-wider">
-                            EST. 2021
+                            EST. 2023
                         </span>
                         <span className="h-px flex-1 bg-linear-to-r from-orange-500/50 to-transparent"></span>
                     </div>
